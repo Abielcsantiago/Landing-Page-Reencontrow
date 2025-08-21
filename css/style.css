@@ -1,0 +1,226 @@
+*{
+    margin:0;
+    padding:0;
+    list-style-type:none;
+    text-decoration:none;
+}
+:root{
+    --principal:#15161B;
+    --verde-claro:#1A7993;
+    --gun-metal:#2C2F37;
+}
+body{
+    background-color:var(--principal);
+    font-family:"Oswald";
+    color:white; 
+}
+.align-content{
+    max-width:1200px;
+    margin:0 auto;
+    padding:0 40px;
+}
+header h1{
+    text-align:center;
+    text-transform:uppercase;
+    font-size:1.6rem;
+    margin:20px 0;
+}
+header h1 span{
+    color:var(--verde-claro);
+}
+#home-container{
+    display:flex;
+    flex-flow:row wrap;
+    justify-content:space-around;
+    min-height:600px;
+    align-items:center;
+    margin-bottom:70px;
+}
+#home-container .col-1{
+    max-width:600px;
+}
+#home-container .col-2{
+    max-width:500px;
+}
+#home-container h2{
+    font-size:2.5rem;
+    font-weight:bold;
+    margin:5px 0 15px;
+}
+#home-container button{
+    font-family:"Oswald";
+    padding:10px 25px;
+    font-size:0.9rem;
+    font-weight:bold;
+    color:white;
+    background-color:var(--verde-claro);
+    border:none;
+    text-transform:uppercase;
+    transition-duration:200ms;
+}
+#home-container button:hover{
+    background-color:white;
+    color:var(--verde-claro);
+}
+#home-container .col-2 img{
+    max-width:100%;
+    border-radius:20px;
+}
+@media screen and (max-width:1196px){
+    #home-container{
+        flex-flow:column nowrap;
+        justify-content: center;
+    }
+    #home-container .col-1{
+        margin-bottom:40px;
+    }
+}
+#topics-container{
+    min-height:400px;
+    margin-bottom:70px;
+}
+#topics-container h3{
+    font-size:1.5rem;
+    text-transform:uppercase;
+    text-align:center;
+    margin-bottom:70px;
+}
+.align-topics {
+    display:flex;
+    flex-flow:row wrap;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+}
+.topics{
+    width:200px;
+    height:200px;
+    background-color:var(--gun-metal);
+    text-align:center;
+    display:flex;
+    flex-flow:column nowrap;
+    align-items:center;
+    justify-content:center;
+    text-transform:uppercase;
+    transition-duration:200ms;
+}
+.topics img{
+    width:40px;
+    display:block;
+    margin-bottom:20px;
+}
+.topics:hover{
+    background-color:var(--verde-claro);
+}
+#container-join{
+    background-color:var(--verde-claro);
+    margin-bottom:70px;
+}
+#container-join .align-content{
+    display:flex;
+    flex-flow:row wrap;
+    justify-content:space-around;
+}
+#container-join .col-1{
+    max-width:500px;
+}
+#container-join .col-2{
+    width:250px;
+    height:300px;
+}
+#container-join .col-2 img{
+    width:100%;
+    height:100%;
+}
+#container-join h3{
+    text-transform:uppercase;
+    font-size:2.3rem;
+    margin-top:20px;
+}
+#container-join p{
+    font-size:1rem;
+    margin:15px 0 20px;
+}
+#container-join button{
+    padding:15px 60px;
+    font-family:"Oswald";
+    text-transform:uppercase;
+    color:black;
+    font-size:0.9rem;
+    font-weight:bold;
+    border:none;
+    transition-duration:200ms;
+    margin-bottom:20px;
+}
+#container-join button:hover{
+    background-color:var(--gun-metal);
+    color:white;
+}
+@media screen and (max-width:942px){
+    #container-join .col-2{
+        display:none;
+    }
+}
+#container-form{
+    text-transform:uppercase;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+#container-form .align-content{
+    margin:0;
+    display:flex;
+    flex-flow:column nowrap;
+    justify-content:space-evenly;
+    align-items:center;
+    min-height:600px;
+    max-width:400px;
+}
+#container-form h3{
+    font-size:1.5rem;
+    text-align:center;
+    margin-bottom:30px;
+}
+#container-form [type="text"], 
+#container-form [type="email"] {
+    width:100%;
+    border:none;
+    padding:15px;
+    margin-bottom:20px;
+    box-sizing:border-box;
+    font-size:1rem;
+}
+#container-form input::placeholder{
+    text-transform:uppercase;
+    font-size:0.8rem;
+    font-family:"Oswald";
+}
+#container-form button{
+    font-family:"Oswald";
+    border:none;
+    padding:10px;
+    text-transform:uppercase;
+    width:100%;
+    font-size:1.2rem;
+    font-weight:bold;
+    color:white;
+    background-color:var(--verde-claro);
+    transition-duration:200ms;
+}
+#container-form button:hover{
+    background-color:white;
+    color:var(--verde-claro);
+}
+#container-form .col-2{
+    display:flex;
+    flex-flow:column nowrap;
+    align-items:center;
+}
+#container-form .col-2 h4{
+    margin-bottom:10px;
+}
+#container-form .col-2 img{
+    width:20px;
+    margin-right:10px;
+}
